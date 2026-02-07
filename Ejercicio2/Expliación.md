@@ -1,0 +1,3 @@
+Este programa compara un número apostado de cuatro cifras con el número ganador del sorteo y determina si el jugador obtiene algún premio. Según cuántas cifras coincidan y en qué orden, se calcula el valor del premio usando las reglas dadas. Si no hay ninguna coincidencia válida, el programa retorna 0, indicando que no se ganó ningún premio. El premio se da al multiplicar la ganancia con la cantidad apostada.
+![alt text](image.png)
+![alt text](image-1.png)

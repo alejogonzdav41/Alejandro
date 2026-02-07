@@ -4,7 +4,7 @@ class Program
 {
     static void Main()
     {
-        string numeroApostado = "0004";
+        string numeroApostado = "0024";
         string numeroGanador = "1234";
         int apuesta = 1000;
 

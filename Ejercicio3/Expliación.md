@@ -1,0 +1,2 @@
+En este código se usa una clase abstracta que define un mensaje y métodos que deben ser implementados por sus clases hijas. Una subclase imprime el mensaje normalmente, mientras que la otra lo imprime cambiando mayúsculas por minúsculas. Además, se demuestra el uso de métodos abstractos, virtuales y sobrescritos, y una clase administradora que crea los objetos y ejecuta sus métodos.
+![alt text](image.png)

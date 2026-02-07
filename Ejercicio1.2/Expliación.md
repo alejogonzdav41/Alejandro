@@ -1,0 +1,2 @@
+El código convierte una cantidad de segundos en horas, minutos y segundos sin usar la clase DateTime. Para hacerlo se dividen los segundos entre 3600 para obtener las horas, luego se usa el residuo para calcular los minutos y finalmente los segundos restantes. El resultado se muestra en formato HH:MM:SS. Adjunté tres ejemplos con distintos números.
+![alt text](image.png)
